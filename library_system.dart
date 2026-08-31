@@ -90,3 +90,37 @@ class Library {
     }
   }
 }
+
+void main() {
+  Library library = Library();
+
+  Book book1 = Book(1, 'Clean Code');
+  Book book2 = Book(2, 'The Pragmatic Programmer');
+  Book book3 = Book(3, 'Design Patterns');
+
+  User user1 = User(1, 'Alice');
+  User user2 = User(2, 'Bob');
+
+  library.addBook(book1);
+  library.addBook(book2);
+  library.addBook(book3);
+
+  library.addUser(user1);
+  library.addUser(user2);
+
+  print('\n--- Initial State ---');
+  library.displayInfo();
+
+  print('\n--- Borrow Operations ---');
+  library.borrowBook(1);
+  library.borrowBook(2);
+
+  print('\n--- After Borrowing ---');
+  library.displayInfo();
+
+  print('\n--- Return Operation ---');
+  library.returnBook(1);
+
+  print('\n--- Final State ---');
+  library.displayInfo();
+}
