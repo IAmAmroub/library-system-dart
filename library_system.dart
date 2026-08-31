@@ -12,3 +12,15 @@ class Book {
     );
   }
 }
+
+class User {
+  int id;
+  String name;
+
+  User(this.id, this.name);
+
+  // Display user information.
+  void displayInfo() {
+    print('User ID: $id | Name: $name');
+  }
+}
